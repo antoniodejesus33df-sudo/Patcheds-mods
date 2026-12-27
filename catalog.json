@@ -14,6 +14,146 @@
         "1.21.1"
       ],
       "vulkan11": true
+    },
+    {
+      "id": "gamma-utils",
+      "name": "Gamma Utils (Full Bright)",
+      "version": "",
+      "description": "Ver en la oscuridad.",
+      "modrinth": "gamma-utils",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "natural-motion-blur",
+      "name": "Natural Motion Blur",
+      "version": "",
+      "description": "Desenfoque de movimiento. Puede no funcionar junto a VulkanMod.",
+      "modrinth": "natural-motion-blur",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "gamma-utils",
+      "name": "Gamma Utils (Full Bright)",
+      "version": "",
+      "description": "Ver en la oscuridad.",
+      "modrinth": "gamma-utils",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "natural-motion-blur",
+      "name": "Natural Motion Blur",
+      "version": "",
+      "description": "Desenfoque de movimiento. Puede no funcionar junto a VulkanMod.",
+      "modrinth": "natural-motion-blur",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "lithium",
+      "name": "Lithium",
+      "version": "",
+      "description": "Optimiza la lógica del juego.",
+      "modrinth": "lithium",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "ferrite-core",
+      "name": "FerriteCore",
+      "version": "",
+      "description": "Usa menos memoria RAM.",
+      "modrinth": "ferrite-core",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "dynamic-fps",
+      "name": "Dynamic FPS",
+      "version": "",
+      "description": "Ahorra batería cuando el juego no está en uso.",
+      "modrinth": "dynamic-fps",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "vulkanmod",
+      "name": "VulkanMod Android",
+      "version": "0.4.8",
+      "description": "Arreglado para Android por Endiq-jar (GitHub).",
+      "file": "VulkanMod_1.21-0.4.8_dev.jar",
+      "url": "https://github.com/Endiq-jar/VulkanMod-Android/releases/download/Vul/VulkanMod_1.21-0.4.8_dev.jar",
+      "sha256": "a7ef86e22f6636dd4aea28edbbd1fa4215ee7f69fdc01b057cbabf5b880b1762",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "vulkanmod",
+      "name": "VulkanMod Android",
+      "version": "0.4.7",
+      "description": "Arreglado para Android por Endiq-jar (GitHub).",
+      "file": "VulkanMod_1.20.4-0.4.7_dev.jar",
+      "url": "https://github.com/Endiq-jar/VulkanMod-Android/releases/download/Vul/VulkanMod_1.20.4-0.4.7_dev.jar",
+      "sha256": "7ed3013be9ed3b36c032b9a1f81a3e054c9ef97f44a03554a702c72823670af5",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.20.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "vulkanmod",
+      "name": "VulkanMod Android",
+      "version": "0.6.8",
+      "description": "Arreglado para Android por Endiq-jar (GitHub).",
+      "file": "VulkanMod-Android-0.6.8+1.21.11-dev-android.jar",
+      "url": "https://github.com/Endiq-jar/VulkanMod-Android/releases/download/Vul/VulkanMod-Android-0.6.8%2B1.21.11-dev-android.jar",
+      "sha256": "36d926a3ad8653504662dbde3f1599d2e52e5a83227c9e7b6110c39e06b73977",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.11"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "vulkanmod",
+      "name": "VulkanMod Android",
+      "version": "1.0.0",
+      "description": "Arreglado para Android por shindozk (GitHub).",
+      "file": "VulkanMod_Android-Arm64-V1.0.0-MC_version-1.21.5-fabric.jar",
+      "url": "https://github.com/shindozk/VulkanMod-Android-ARM64/releases/download/v1.0.0/VulkanMod_Android-Arm64-V1.0.0-MC_version-1.21.5-fabric.jar",
+      "sha256": "03e93b9f22fc1f019611c7ea316d3f61565847f5b282a15055aa730f691e536c",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.5"
+      ],
+      "vulkan11": false
     }
   ]
 }
