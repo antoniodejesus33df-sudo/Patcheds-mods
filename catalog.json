@@ -13,55 +13,8 @@
         "1.21",
         "1.21.1"
       ],
-      "vulkan11": true
-    },
-    {
-      "id": "gamma-utils",
-      "name": "Gamma Utils (Full Bright)",
-      "version": "",
-      "description": "Ver en la oscuridad.",
-      "modrinth": "gamma-utils",
-      "loader": "Fabric",
-      "minecraft": [
-        "1.21.1"
-      ],
-      "vulkan11": false
-    },
-    {
-      "id": "natural-motion-blur",
-      "name": "Natural Motion Blur",
-      "version": "",
-      "description": "Desenfoque de movimiento. Puede no funcionar junto a VulkanMod.",
-      "modrinth": "natural-motion-blur",
-      "loader": "Fabric",
-      "minecraft": [
-        "1.21.1"
-      ],
-      "vulkan11": false
-    },
-    {
-      "id": "gamma-utils",
-      "name": "Gamma Utils (Full Bright)",
-      "version": "",
-      "description": "Ver en la oscuridad.",
-      "modrinth": "gamma-utils",
-      "loader": "Fabric",
-      "minecraft": [
-        "1.21.4"
-      ],
-      "vulkan11": false
-    },
-    {
-      "id": "natural-motion-blur",
-      "name": "Natural Motion Blur",
-      "version": "",
-      "description": "Desenfoque de movimiento. Puede no funcionar junto a VulkanMod.",
-      "modrinth": "natural-motion-blur",
-      "loader": "Fabric",
-      "minecraft": [
-        "1.21.4"
-      ],
-      "vulkan11": false
+      "vulkan11": true,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/vulkanmod.png"
     },
     {
       "id": "vulkanmod",
@@ -75,7 +28,8 @@
       "minecraft": [
         "1.21"
       ],
-      "vulkan11": false
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/vulkanmod.png"
     },
     {
       "id": "vulkanmod",
@@ -89,7 +43,8 @@
       "minecraft": [
         "1.20.4"
       ],
-      "vulkan11": false
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/vulkanmod.png"
     },
     {
       "id": "vulkanmod",
@@ -103,7 +58,8 @@
       "minecraft": [
         "1.21.11"
       ],
-      "vulkan11": false
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/vulkanmod.png"
     },
     {
       "id": "vulkanmod",
@@ -117,7 +73,8 @@
       "minecraft": [
         "1.21.5"
       ],
-      "vulkan11": false
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/vulkanmod.png"
     },
     {
       "id": "poxy",
@@ -132,6 +89,603 @@
         "26.3"
       ],
       "vulkan11": false
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "version": "",
+      "description": "Más FPS al dibujar el mundo. No lo uses junto con VulkanMod.",
+      "modrinth": "sodium",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/sodium.png"
+    },
+    {
+      "id": "lithium",
+      "name": "Lithium",
+      "version": "",
+      "description": "Optimiza la lógica del juego.",
+      "modrinth": "lithium",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/lithium.png"
+    },
+    {
+      "id": "ferrite-core",
+      "name": "FerriteCore",
+      "version": "",
+      "description": "Usa menos memoria RAM.",
+      "modrinth": "ferrite-core",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/ferrite-core.png"
+    },
+    {
+      "id": "entityculling",
+      "name": "Entity Culling",
+      "version": "",
+      "description": "No dibuja las entidades que no ves.",
+      "modrinth": "entityculling",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/entityculling.png"
+    },
+    {
+      "id": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "version": "",
+      "description": "Interfaz y textos más rápidos.",
+      "modrinth": "immediatelyfast",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/immediatelyfast.png"
+    },
+    {
+      "id": "moreculling",
+      "name": "More Culling",
+      "version": "",
+      "description": "Oculta caras que no se ven para ganar FPS.",
+      "modrinth": "moreculling",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/moreculling.png"
+    },
+    {
+      "id": "dynamic-fps",
+      "name": "Dynamic FPS",
+      "version": "",
+      "description": "Baja los FPS cuando no estás jugando y ahorra batería.",
+      "modrinth": "dynamic-fps",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/dynamic-fps.png"
+    },
+    {
+      "id": "krypton",
+      "name": "Krypton",
+      "version": "",
+      "description": "Mejora la conexión en servidores.",
+      "modrinth": "krypton",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/krypton.png"
+    },
+    {
+      "id": "c2me-fabric",
+      "name": "Concurrent Chunk Management Engine (Fabric)",
+      "version": "",
+      "description": "Carga chunks usando más núcleos.",
+      "modrinth": "c2me-fabric",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/c2me-fabric.png"
+    },
+    {
+      "id": "cull-leaves",
+      "name": "Cull Leaves",
+      "version": "",
+      "description": "Hojas más ligeras.",
+      "modrinth": "cull-leaves",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/cull-leaves.png"
+    },
+    {
+      "id": "ebe",
+      "name": "Enhanced Block Entities",
+      "version": "",
+      "description": "Cofres y carteles más rápidos.",
+      "modrinth": "ebe",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/ebe.png"
+    },
+    {
+      "id": "debugify",
+      "name": "Debugify",
+      "version": "",
+      "description": "Corrige errores del juego original.",
+      "modrinth": "debugify",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/debugify.png"
+    },
+    {
+      "id": "modmenu",
+      "name": "Mod Menu",
+      "version": "",
+      "description": "Lista y ajustes de tus mods.",
+      "modrinth": "modmenu",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/modmenu.png"
+    },
+    {
+      "id": "zoomify",
+      "name": "Zoomify (Zoom)",
+      "version": "",
+      "description": "Zoom con una tecla.",
+      "modrinth": "zoomify",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/zoomify.png"
+    },
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "version": "",
+      "description": "Muestra cuánto alimenta la comida.",
+      "modrinth": "appleskin",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/appleskin.png"
+    },
+    {
+      "id": "jade",
+      "name": "Jade 🔍",
+      "version": "",
+      "description": "Dice qué bloque o criatura estás mirando.",
+      "modrinth": "jade",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/jade.png"
+    },
+    {
+      "id": "xaeros-minimap",
+      "name": "Xaero's Minimap",
+      "version": "",
+      "description": "Minimapa en pantalla.",
+      "modrinth": "xaeros-minimap",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/xaeros-minimap.png"
+    },
+    {
+      "id": "xaeros-world-map",
+      "name": "Xaero's World Map",
+      "version": "",
+      "description": "Mapa completo del mundo.",
+      "modrinth": "xaeros-world-map",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/xaeros-world-map.png"
+    },
+    {
+      "id": "journeymap",
+      "name": "JourneyMap",
+      "version": "",
+      "description": "Mapa con puntos guardados.",
+      "modrinth": "journeymap",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/journeymap.png"
+    },
+    {
+      "id": "shulkerboxtooltip",
+      "name": "Shulker Box Tooltip",
+      "version": "",
+      "description": "Ve el contenido de las cajas shulker.",
+      "modrinth": "shulkerboxtooltip",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/shulkerboxtooltip.png"
+    },
+    {
+      "id": "mouse-tweaks",
+      "name": "Mouse Tweaks",
+      "version": "",
+      "description": "Mueve objetos del inventario más fácil.",
+      "modrinth": "mouse-tweaks",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/mouse-tweaks.png"
+    },
+    {
+      "id": "betterf3",
+      "name": "BetterF3",
+      "version": "",
+      "description": "Pantalla F3 más clara.",
+      "modrinth": "betterf3",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/betterf3.png"
+    },
+    {
+      "id": "chat-heads",
+      "name": "Chat Heads",
+      "version": "",
+      "description": "Cabezas de jugadores en el chat.",
+      "modrinth": "chat-heads",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/chat-heads.png"
+    },
+    {
+      "id": "3dskinlayers",
+      "name": "3D Skin Layers",
+      "version": "",
+      "description": "Capas de la skin en 3D.",
+      "modrinth": "3dskinlayers",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/3dskinlayers.png"
+    },
+    {
+      "id": "not-enough-animations",
+      "name": "Not Enough Animations",
+      "version": "",
+      "description": "Animaciones estilo 1.7.",
+      "modrinth": "not-enough-animations",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/not-enough-animations.png"
+    },
+    {
+      "id": "wavey-capes",
+      "name": "Wavey Capes",
+      "version": "",
+      "description": "Capas que se mueven.",
+      "modrinth": "wavey-capes",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/wavey-capes.png"
+    },
+    {
+      "id": "eating-animation",
+      "name": "Eating Animation",
+      "version": "",
+      "description": "Animación al comer.",
+      "modrinth": "eating-animation",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/eating-animation.png"
+    },
+    {
+      "id": "visuality",
+      "name": "Visuality",
+      "version": "",
+      "description": "Partículas nuevas.",
+      "modrinth": "visuality",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/visuality.png"
+    },
+    {
+      "id": "presence-footsteps",
+      "name": "Presence Footsteps",
+      "version": "",
+      "description": "Sonidos de pasos variados.",
+      "modrinth": "presence-footsteps",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/presence-footsteps.png"
+    },
+    {
+      "id": "sound-physics-remastered",
+      "name": "Sound Physics Remastered",
+      "version": "",
+      "description": "Eco y sonido realista.",
+      "modrinth": "sound-physics-remastered",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/sound-physics-remastered.png"
+    },
+    {
+      "id": "lambdynamiclights",
+      "name": "LambDynamicLights - Dynamic Lights",
+      "version": "",
+      "description": "Las antorchas en la mano alumbran.",
+      "modrinth": "lambdynamiclights",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/lambdynamiclights.png"
+    },
+    {
+      "id": "continuity",
+      "name": "Continuity",
+      "version": "",
+      "description": "Texturas conectadas.",
+      "modrinth": "continuity",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/continuity.png"
+    },
+    {
+      "id": "capes",
+      "name": "Capes",
+      "version": "",
+      "description": "Muestra capas de otros servicios.",
+      "modrinth": "capes",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/capes.png"
+    },
+    {
+      "id": "status-effect-bars",
+      "name": "Status Effect Bars",
+      "version": "",
+      "description": "Barra del tiempo de los efectos.",
+      "modrinth": "status-effect-bars",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/status-effect-bars.png"
+    },
+    {
+      "id": "litematica",
+      "name": "Litematica",
+      "version": "",
+      "description": "Esquemas para construir.",
+      "modrinth": "litematica",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/litematica.png"
+    },
+    {
+      "id": "freecam",
+      "name": "Freecam",
+      "version": "",
+      "description": "Cámara libre.",
+      "modrinth": "freecam",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/freecam.png"
+    },
+    {
+      "id": "no-chat-reports",
+      "name": "No Chat Reports",
+      "version": "",
+      "description": "Evita los reportes de chat.",
+      "modrinth": "no-chat-reports",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/no-chat-reports.png"
+    },
+    {
+      "id": "iris",
+      "name": "Iris Shaders",
+      "version": "",
+      "description": "Shaders. No funciona con VulkanMod.",
+      "modrinth": "iris",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/iris.png"
+    },
+    {
+      "id": "gamma-utils",
+      "name": "Gamma Utils (Fullbright)",
+      "version": "",
+      "description": "Ver en la oscuridad.",
+      "modrinth": "gamma-utils",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/gamma-utils.png"
+    },
+    {
+      "id": "natural-motion-blur",
+      "name": "Natural Motion Blur",
+      "version": "",
+      "description": "Desenfoque de movimiento.",
+      "modrinth": "natural-motion-blur",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.11"
+      ],
+      "vulkan11": false,
+      "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/natural-motion-blur.png"
     }
   ]
 }
