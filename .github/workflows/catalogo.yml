@@ -1,0 +1,20 @@
+name: Actualizar catálogo
+on:
+  workflow_dispatch:
+  push:
+    paths: [tools/catalogo.py, .github/workflows/catalogo.yml]
+permissions:
+  contents: write
+jobs:
+  catalogo:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python3 tools/catalogo.py
+      - run: |
+          git config user.name antoniodejesus33df-sudo
+          git config user.email antoniodejesus33df-sudo@users.noreply.github.com
+          git add catalog.json icons
+          git commit -m "Actualizar catálogo e iconos" || exit 0
+          git push
