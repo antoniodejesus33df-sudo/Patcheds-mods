@@ -154,6 +154,246 @@
         "1.21.5"
       ],
       "vulkan11": false
+    },
+    {
+      "id": "modmenu",
+      "name": "Mod Menu",
+      "version": "",
+      "description": "Lista y configura tus mods.",
+      "modrinth": "modmenu",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "version": "",
+      "description": "Muestra la saturación de la comida.",
+      "modrinth": "appleskin",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "zoomify",
+      "name": "Zoomify",
+      "version": "",
+      "description": "Zoom configurable.",
+      "modrinth": "zoomify",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "version": "",
+      "description": "Muestra qué bloque o criatura miras.",
+      "modrinth": "jade",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "entityculling",
+      "name": "Entity Culling",
+      "version": "",
+      "description": "No dibuja lo que no se ve.",
+      "modrinth": "entityculling",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "shulkerboxtooltip",
+      "name": "Shulker Box Tooltip",
+      "version": "",
+      "description": "Mira el contenido de las shulker.",
+      "modrinth": "shulkerboxtooltip",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "mouse-tweaks",
+      "name": "Mouse Tweaks",
+      "version": "",
+      "description": "Ordena el inventario más rápido.",
+      "modrinth": "mouse-tweaks",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "betterf3",
+      "name": "BetterF3",
+      "version": "",
+      "description": "Pantalla F3 más clara.",
+      "modrinth": "betterf3",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "lambdynamiclights",
+      "name": "LambDynamicLights",
+      "version": "",
+      "description": "Las antorchas en la mano iluminan.",
+      "modrinth": "lambdynamiclights",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "chat-heads",
+      "name": "Chat Heads",
+      "version": "",
+      "description": "Cabezas de jugadores en el chat.",
+      "modrinth": "chat-heads",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "modmenu",
+      "name": "Mod Menu",
+      "version": "",
+      "description": "Lista y configura tus mods.",
+      "modrinth": "modmenu",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "version": "",
+      "description": "Muestra la saturación de la comida.",
+      "modrinth": "appleskin",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "zoomify",
+      "name": "Zoomify",
+      "version": "",
+      "description": "Zoom configurable.",
+      "modrinth": "zoomify",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "version": "",
+      "description": "Muestra qué bloque o criatura miras.",
+      "modrinth": "jade",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "entityculling",
+      "name": "Entity Culling",
+      "version": "",
+      "description": "No dibuja lo que no se ve.",
+      "modrinth": "entityculling",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "shulkerboxtooltip",
+      "name": "Shulker Box Tooltip",
+      "version": "",
+      "description": "Mira el contenido de las shulker.",
+      "modrinth": "shulkerboxtooltip",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "mouse-tweaks",
+      "name": "Mouse Tweaks",
+      "version": "",
+      "description": "Ordena el inventario más rápido.",
+      "modrinth": "mouse-tweaks",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "betterf3",
+      "name": "BetterF3",
+      "version": "",
+      "description": "Pantalla F3 más clara.",
+      "modrinth": "betterf3",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "lambdynamiclights",
+      "name": "LambDynamicLights",
+      "version": "",
+      "description": "Las antorchas en la mano iluminan.",
+      "modrinth": "lambdynamiclights",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
+    },
+    {
+      "id": "chat-heads",
+      "name": "Chat Heads",
+      "version": "",
+      "description": "Cabezas de jugadores en el chat.",
+      "modrinth": "chat-heads",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21.4"
+      ],
+      "vulkan11": false
     }
   ]
 }
