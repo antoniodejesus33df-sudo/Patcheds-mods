@@ -1,3 +1,7 @@
 VulkanMod (c) Collateral, LGPL-3.0: https://github.com/xCollateral/VulkanMod
 Licencia: https://www.gnu.org/licenses/lgpl-3.0.html
 Esta copia está modificada. Los cambios se generan con PatchVulkanMod.java a partir del .jar oficial 0.6.7+1.21.1.
+
+
+VulkanMod-0.6.8-1.21.11-vk11.jar parte de VulkanMod-Android 0.6.8+1.21.11 (https://github.com/Endiq-jar/VulkanMod-Android, LGPL-3.0).
+Modificado con PatchVulkanMod12111.java.

@@ -48,17 +48,17 @@
     },
     {
       "id": "vulkanmod",
-      "name": "VulkanMod Android",
-      "version": "0.6.8",
-      "description": "Arreglado para Android por Endiq-jar (GitHub).",
-      "file": "VulkanMod-Android-0.6.8+1.21.11-dev-android.jar",
-      "url": "https://github.com/Endiq-jar/VulkanMod-Android/releases/download/Vul/VulkanMod-Android-0.6.8%2B1.21.11-dev-android.jar",
-      "sha256": "36d926a3ad8653504662dbde3f1599d2e52e5a83227c9e7b6110c39e06b73977",
+      "name": "VulkanMod",
+      "version": "0.6.8 (parche Vulkan 1.1)",
+      "description": "Versión Android de Endiq-jar, ajustada para Vulkan 1.1. En pruebas.",
+      "file": "VulkanMod-0.6.8-1.21.11-vk11.jar",
+      "url": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/VulkanMod-0.6.8-1.21.11-vk11.jar",
+      "sha256": "af1ec4dfaa0969b87a5fd746533f3b76f7edf7fbe30c1e896592bbf5163ca09c",
       "loader": "Fabric",
       "minecraft": [
         "1.21.11"
       ],
-      "vulkan11": false,
+      "vulkan11": true,
       "icon": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/icons/vulkanmod.png"
     },
     {
