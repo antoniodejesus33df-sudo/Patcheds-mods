@@ -1,0 +1,19 @@
+{
+  "mods": [
+    {
+      "id": "vulkanmod",
+      "name": "VulkanMod",
+      "version": "0.6.7 (parche Vulkan 1.1)",
+      "description": "Arregla el cierre 'Failed to find queue family with transfer support' y compila los shaders para Vulkan 1.1.",
+      "file": "VulkanMod-0.6.7-vk11.jar",
+      "url": "https://raw.githubusercontent.com/antoniodejesus33df-sudo/Patcheds-mods/main/VulkanMod-0.6.7-vk11.jar",
+      "sha256": "969a9aa8a7709d5281cbc56fbfb48d54cca893dcaa119b2c34ba9aa914dd8090",
+      "loader": "Fabric",
+      "minecraft": [
+        "1.21",
+        "1.21.1"
+      ],
+      "vulkan11": true
+    }
+  ]
+}
